@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telecom Foundation — AI Support Assistant</title>
+<link rel="icon" href="logo.png?v=3">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+
+<header class="top-bar">
+    <div class="brand">
+        <img class="logo-img" src="logo.png?v=3" alt="Telecom Foundation logo">
+        <div class="brand-text">
+            <h1>Telecom Foundation</h1>
+            <span>AI Support Assistant</span>
+        </div>
+    </div>
+    <div class="top-actions">
+        <div class="status"><span class="dot"></span> Online 24/7</div>
+        <button id="newChatBtn" class="new-chat" title="Start a new conversation">⟳ New Chat</button>
+    </div>
+</header>
+
+<main class="chat-area" id="chatArea">
+    <div class="hero" id="hero">
+        <div class="hero-badge">Welcome</div>
+        <h2>How can we help you today?</h2>
+        <p>Ask anything about Telecom Foundation — our services, plans, network
+           coverage, billing, or technical support. Type below or pick a topic.</p>
+        <div class="chips-label">Quick topics</div>
+        <div class="chips" id="chips"></div>
+    </div>
+    <div class="messages" id="messages"></div>
+</main>
+
+<footer class="input-bar">
+    <div class="input-wrap">
+        <textarea id="userInput" rows="1" placeholder="Ask Telecom Foundation…"></textarea>
+        <button id="sendBtn" class="send-btn" title="Send message">➤</button>
+    </div>
+    <div class="disclaimer">© 2026 Telecom Foundation · All rights reserved · Powered by AI</div>
+</footer>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>

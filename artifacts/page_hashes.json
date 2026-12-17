@@ -1,0 +1,296 @@
+{
+  "About Us/History": {
+    "section": "About Us",
+    "page": "History",
+    "url": "https://www.telecomfoundation.org.pk/history",
+    "hash": "1f9d275c79121588c3ff2f751637cc99bcf6f72c677f379d050b923fedca77f6",
+    "last_checked": "2026-12-16T08:34:15+00:00"
+  },
+  "About Us/Vision": {
+    "section": "About Us",
+    "page": "Vision",
+    "url": "https://www.telecomfoundation.org.pk/vision",
+    "hash": "81930f74016aae4fb4f2a35d8bd85fef4851be889716af19f254ecb5e4ed1624",
+    "last_checked": "2026-12-16T08:34:25+00:00"
+  },
+  "About Us/Board of Governors": {
+    "section": "About Us",
+    "page": "Board of Governors",
+    "url": "https://www.telecomfoundation.org.pk/board-of-governers",
+    "hash": "28829c38bdc6d4d4724774b858d7c60b47d5f0bef33676bcf77452db51568be3",
+    "last_checked": "2026-12-16T08:34:29+00:00"
+  },
+  "About Us/Chairman": {
+    "section": "About Us",
+    "page": "Chairman",
+    "url": "https://www.telecomfoundation.org.pk/chairman",
+    "hash": "13ae24d4c650e5925aad11ad990b0421849999a603ab0714b0a9e817ed3946ff",
+    "last_checked": "2026-12-16T08:34:35+00:00"
+  },
+  "About Us/President & CEO": {
+    "section": "About Us",
+    "page": "President & CEO",
+    "url": "https://www.telecomfoundation.org.pk/president-ceo",
+    "hash": "d5dd2e8a40aab7ba7a0f97a525e85a64a769ae7733e21bfe89a0d0ca265507ca",
+    "last_checked": "2026-12-16T08:34:44+00:00"
+  },
+  "About Us/Subsidiaries": {
+    "section": "About Us",
+    "page": "Subsidiaries",
+    "url": "https://www.telecomfoundation.org.pk/subsidiaries",
+    "hash": "1823495d73dfbf9b9402a305e614621b77a7ee4074897b5d96a16feb84cf1625",
+    "last_checked": "2026-12-16T08:34:50+00:00"
+  },
+  "About Us/Logo Story": {
+    "section": "About Us",
+    "page": "Logo Story",
+    "url": "https://www.telecomfoundation.org.pk/logo-story",
+    "hash": "b4237da8c8de883e3492657d147f19cfd335c3d3ff189e1b865f368272de393c",
+    "last_checked": "2026-12-16T08:34:57+00:00"
+  },
+  "Departments/Departments Overview": {
+    "section": "Departments",
+    "page": "Departments Overview",
+    "url": "https://www.telecomfoundation.org.pk/departments",
+    "hash": "6f6bd8ed0e98acce9ff59952e6450b351516729109fdb542e9e03e341328ff23",
+    "last_checked": "2026-12-16T08:35:02+00:00"
+  },
+  "Departments/Social Welfare": {
+    "section": "Departments",
+    "page": "Social Welfare",
+    "url": "https://sm-it-hq.wixsite.com/website",
+    "hash": "9309109e80ea88796ef7fc6b0d674a6fd9802209fb95fbc4b40924ef40dffadf",
+    "last_checked": "2026-12-16T08:35:07+00:00"
+  },
+  "Departments/Business Development": {
+    "section": "Departments",
+    "page": "Business Development",
+    "url": "https://www.telecomfoundation.org.pk/business-development",
+    "hash": "c838181d21c8c66de9c21a1f4a6fb504801209349882a0adbce6854afff85ade",
+    "last_checked": "2026-12-16T08:35:12+00:00"
+  },
+  "Departments/Technical": {
+    "section": "Departments",
+    "page": "Technical",
+    "url": "https://www.telecomfoundation.org.pk/technical",
+    "hash": "7ba459de2a19e63a85a32dac8a64fd9afbf6447c600ef670ea5f62c3b48b4921",
+    "last_checked": "2026-12-16T08:35:17+00:00"
+  },
+  "Departments/Finance": {
+    "section": "Departments",
+    "page": "Finance",
+    "url": "https://www.telecomfoundation.org.pk/finance",
+    "hash": "1fdc148742986c1035039aff8a4d2f926129cc5bf89e3d60ba0d189bf1c05fd5",
+    "last_checked": "2026-12-16T08:35:29+00:00"
+  },
+  "Departments/HR & Admin": {
+    "section": "Departments",
+    "page": "HR & Admin",
+    "url": "https://www.telecomfoundation.org.pk/hr-admin",
+    "hash": "909401d171bcf601f5a5c63a4bde85599501fb63551156e42f55b2a71807b0da",
+    "last_checked": "2026-12-16T08:35:33+00:00"
+  },
+  "Services/Services Overview": {
+    "section": "Services",
+    "page": "Services Overview",
+    "url": "https://www.telecomfoundation.org.pk/services",
+    "hash": "59729068f3413014cb879942efb5ff8d74dfe47aa97b80da4d1290b2266c7afb",
+    "last_checked": "2026-12-16T08:35:38+00:00"
+  },
+  "Services/Social Welfare (Schools, Health Services)": {
+    "section": "Services",
+    "page": "Social Welfare (Schools, Health Services)",
+    "url": "https://sm-it-hq.wixsite.com/website",
+    "hash": "9309109e80ea88796ef7fc6b0d674a6fd9802209fb95fbc4b40924ef40dffadf",
+    "last_checked": "2026-12-16T08:35:38+00:00"
+  },
+  "Services/Digital ICT Networks": {
+    "section": "Services",
+    "page": "Digital ICT Networks",
+    "url": "https://www.telecomfoundation.org.pk/telecom-access-network",
+    "hash": "99a815cdf48a216fcc718b699759900fd4c9765ab2ecd34aa832323c122c887a",
+    "last_checked": "2026-12-16T08:35:42+00:00"
+  },
+  "Services/Smart Digital Green Services (Solar)": {
+    "section": "Services",
+    "page": "Smart Digital Green Services (Solar)",
+    "url": "https://www.telecomfoundation.org.pk/smart-digital-green",
+    "hash": "15c65df93d0978d3d417758b5fb384feed6eee26ecc42fcd58817f882159e693",
+    "last_checked": "2026-12-16T08:35:46+00:00"
+  },
+  "Services/Digital Trainings": {
+    "section": "Services",
+    "page": "Digital Trainings",
+    "url": "https://www.telecomfoundation.org.pk/digitaltrainings",
+    "hash": "2f2eacc7e94286acd6d8050a40e552569999312d2bc8da64006f235035c5f7d1",
+    "last_checked": "2026-12-16T08:35:56+00:00"
+  },
+  "Services/Real Estate": {
+    "section": "Services",
+    "page": "Real Estate",
+    "url": "https://www.telecomfoundation.org.pk/real-estate",
+    "hash": "a5645ec9ad4e262c22ea41b5c7564c5ab8e11de8a1111f1c1a6c53d0d3241f23",
+    "last_checked": "2026-12-16T08:36:05+00:00"
+  },
+  "Opportunities/Opportunities Overview": {
+    "section": "Opportunities",
+    "page": "Opportunities Overview",
+    "url": "https://www.telecomfoundation.org.pk/opportunities",
+    "hash": "16012e22a9e4004b15fa19409c9f64d1e775c2f33732c59dec9d41e04da528ea",
+    "last_checked": "2026-12-16T08:36:10+00:00"
+  },
+  "Opportunities/Jobs": {
+    "section": "Opportunities",
+    "page": "Jobs",
+    "url": "https://www.telecomfoundation.org.pk/jobs",
+    "hash": "722e8b54926e5883abcbb2f443cc0394b5494f1e1822177f4cf6e91af7d8ac57",
+    "last_checked": "2026-12-16T08:36:16+00:00"
+  },
+  "Opportunities/Business Opportunities": {
+    "section": "Opportunities",
+    "page": "Business Opportunities",
+    "url": "https://www.telecomfoundation.org.pk/business-opportunities",
+    "hash": "23b0018eaaa5d870dc0c2f69e35e768b6dc64a6be6e75d0e3048eb890958e94b",
+    "last_checked": "2026-12-16T08:36:27+00:00"
+  },
+  "News/News": {
+    "section": "News",
+    "page": "News",
+    "url": "https://www.telecomfoundation.org.pk/news",
+    "hash": "98fd28eb7f57ff305084e49de1f45b6c0d1d1f350f2f62adebc9e6a5e17f401e",
+    "last_checked": "2026-12-16T08:36:37+00:00"
+  },
+  "Social Welfare/Home": {
+    "section": "Social Welfare",
+    "page": "Home",
+    "url": "https://sm-it-hq.wixsite.com/website",
+    "hash": "9309109e80ea88796ef7fc6b0d674a6fd9802209fb95fbc4b40924ef40dffadf",
+    "last_checked": "2026-12-16T08:36:37+00:00"
+  },
+  "Social Welfare/History": {
+    "section": "Social Welfare",
+    "page": "History",
+    "url": "https://sm-it-hq.wixsite.com/website/history",
+    "hash": "1f9d275c79121588c3ff2f751637cc99bcf6f72c677f379d050b923fedca77f6",
+    "last_checked": "2026-12-16T08:36:42+00:00"
+  },
+  "Social Welfare/Vision": {
+    "section": "Social Welfare",
+    "page": "Vision",
+    "url": "https://sm-it-hq.wixsite.com/website/vision",
+    "hash": "81930f74016aae4fb4f2a35d8bd85fef4851be889716af19f254ecb5e4ed1624",
+    "last_checked": "2026-12-16T08:36:47+00:00"
+  },
+  "Social Welfare/Board of Governors": {
+    "section": "Social Welfare",
+    "page": "Board of Governors",
+    "url": "https://sm-it-hq.wixsite.com/website/board-of-governers",
+    "hash": "bf1f66c60fc447f0c542ba6e2bc6a488645c7a5d38fc21c77e6c0182284891c0",
+    "last_checked": "2026-12-16T08:36:53+00:00"
+  },
+  "Social Welfare/Chairman": {
+    "section": "Social Welfare",
+    "page": "Chairman",
+    "url": "https://sm-it-hq.wixsite.com/website/chairman",
+    "hash": "13ae24d4c650e5925aad11ad990b0421849999a603ab0714b0a9e817ed3946ff",
+    "last_checked": "2026-12-16T08:36:58+00:00"
+  },
+  "Social Welfare/President & CEO": {
+    "section": "Social Welfare",
+    "page": "President & CEO",
+    "url": "https://sm-it-hq.wixsite.com/website/president-ceo",
+    "hash": "d5dd2e8a40aab7ba7a0f97a525e85a64a769ae7733e21bfe89a0d0ca265507ca",
+    "last_checked": "2026-12-16T08:37:04+00:00"
+  },
+  "Social Welfare/Subsidiaries": {
+    "section": "Social Welfare",
+    "page": "Subsidiaries",
+    "url": "https://sm-it-hq.wixsite.com/website/subsidiaries",
+    "hash": "1823495d73dfbf9b9402a305e614621b77a7ee4074897b5d96a16feb84cf1625",
+    "last_checked": "2026-12-16T08:37:13+00:00"
+  },
+  "Social Welfare/Logo Story": {
+    "section": "Social Welfare",
+    "page": "Logo Story",
+    "url": "https://sm-it-hq.wixsite.com/website/logo-story",
+    "hash": "b4237da8c8de883e3492657d147f19cfd335c3d3ff189e1b865f368272de393c",
+    "last_checked": "2026-12-16T08:37:18+00:00"
+  },
+  "Social Welfare/Digital Smart Labs": {
+    "section": "Social Welfare",
+    "page": "Digital Smart Labs",
+    "url": "https://sm-it-hq.wixsite.com/website/ict-labs",
+    "hash": "639215a2586567819118253746cde5ecc02b8315b32168ec292814d0a48a2f23",
+    "last_checked": "2026-12-16T08:37:23+00:00"
+  },
+  "Social Welfare/Programs": {
+    "section": "Social Welfare",
+    "page": "Programs",
+    "url": "https://sm-it-hq.wixsite.com/website/programs",
+    "hash": "fff43bf0b71e217d19e7fff9e9625a128172040b2fa03e7ce7c6d2e3b8c51dce",
+    "last_checked": "2026-12-16T08:37:28+00:00"
+  },
+  "Social Welfare/Fee Structure": {
+    "section": "Social Welfare",
+    "page": "Fee Structure",
+    "url": "https://sm-it-hq.wixsite.com/website/fee-structure",
+    "hash": "cb7069af0e69ad8a2cc0c7e595c89437b4e9c534e572d9a3ff77e85d81aa18ac",
+    "last_checked": "2026-12-16T08:37:33+00:00"
+  },
+  "Social Welfare/Policy": {
+    "section": "Social Welfare",
+    "page": "Policy",
+    "url": "https://sm-it-hq.wixsite.com/website/policy",
+    "hash": "4bd76f8f9b4ec346615723c522cdb3e340596c6d30376aa0cadc71e40faf49f5",
+    "last_checked": "2026-12-16T08:37:38+00:00"
+  },
+  "Social Welfare/Campuses": {
+    "section": "Social Welfare",
+    "page": "Campuses",
+    "url": "https://sm-it-hq.wixsite.com/website/campuses",
+    "hash": "deb70bd972f3fe986edf424ae4a17eb58fe2bb940be285787469c52bbebf14ac",
+    "last_checked": "2026-12-16T08:37:42+00:00"
+  },
+  "Social Welfare/General Policies": {
+    "section": "Social Welfare",
+    "page": "General Policies",
+    "url": "https://sm-it-hq.wixsite.com/website/general-policies",
+    "hash": "048048b6015702fb99c89adc267814bebab14fa0a99657bd939b2b1cabe2768d",
+    "last_checked": "2026-12-16T08:37:47+00:00"
+  },
+  "Social Welfare/Health": {
+    "section": "Social Welfare",
+    "page": "Health",
+    "url": "https://sm-it-hq.wixsite.com/website/health",
+    "hash": "ce4f06d59696e4dbbd8ae6015dc0cffe2ed2298a1348075ec460baff359d5b83",
+    "last_checked": "2026-12-16T08:37:52+00:00"
+  },
+  "Social Welfare/Transforming Communities": {
+    "section": "Social Welfare",
+    "page": "Transforming Communities",
+    "url": "https://sm-it-hq.wixsite.com/website/copy-of-transforming-communities",
+    "hash": "bd5f04f7aadf569d1ef786ddcd313e4a48a94f820afe12794d515c5661b76ff7",
+    "last_checked": "2026-12-16T08:37:58+00:00"
+  },
+  "Social Welfare/Donate Now": {
+    "section": "Social Welfare",
+    "page": "Donate Now",
+    "url": "https://sm-it-hq.wixsite.com/website/donate",
+    "hash": "c4a7c76ba2f7d34ee802eed0a6e1336373dbd4901909fe150b73cb1bf4055b30",
+    "last_checked": "2026-12-16T08:38:05+00:00"
+  },
+  "Social Welfare/News": {
+    "section": "Social Welfare",
+    "page": "News",
+    "url": "https://sm-it-hq.wixsite.com/website/news",
+    "hash": "47a22123736b75f90acbc99962c1ab55c5ca0f91ed0c1ed5d59f31cfbaec7d25",
+    "last_checked": "2026-12-16T08:38:10+00:00"
+  },
+  "Social Welfare/Career": {
+    "section": "Social Welfare",
+    "page": "Career",
+    "url": "https://sm-it-hq.wixsite.com/website/jobs",
+    "hash": "6ae1761783c3090e1f9bb172d8b4a785935617f21216cf720b118dc7d65da708",
+    "last_checked": "2026-12-16T08:38:15+00:00"
+  }
+}
