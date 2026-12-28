@@ -123,15 +123,9 @@ The sync tier intervals are:
 | News and Opportunities | Every 2 weeks |
 | Other sections | Every month |
 
-Start the scheduler with:
-
-```bat
-venv\Scripts\python.exe start_sync.py --schedule
-```
-
-Close or stop the synchronization process only when updates are no longer
-needed. A failed website page preserves its previous stored content instead of
-corrupting the knowledge base.
+Start the scheduler by double-clicking `sync.bat`. Keep the synchronization
+window open while automatic updates are needed. A failed website page preserves
+its previous stored content instead of corrupting the knowledge base.
 
 ## Troubleshooting
 
