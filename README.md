@@ -50,7 +50,7 @@ Download or clone the repository and extract it to the target server.
 
 ### 2. Run Initial Setup
 
-Run `setup.bat` once.
+Double-click `setup.bat` once to install all required packages and dependencies.
 
 The setup script:
 
