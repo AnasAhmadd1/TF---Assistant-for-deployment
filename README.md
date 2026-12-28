@@ -1,71 +1,149 @@
-# TF AI Assistant — Deployment Guide
+# TF AI Assistant - Deployment Package
 
-**Developed by Anas Ahmad**
+A deployment-ready distribution of the **Telecom Foundation RAG chatbot**,
+developed by **Anas Ahmad**.
 
-Simple step-by-step instructions to deploy the TF AI Assistant on a server.
+This repository packages the backend as Nuitka-compiled `.pyd` modules together
+with the knowledge base, vector indexes, web interface, setup scripts, and
+configuration files needed for a Windows server deployment.
 
----
+## Features
+
+- Retrieval-Augmented Generation for official Telecom Foundation information
+- Hybrid search using BM25 and BGE-M3 semantic embeddings
+- ChromaDB vector storage and Reciprocal Rank Fusion
+- Groq-powered streamed responses
+- Spelling correction, abbreviation expansion, and conversational query rewriting
+- Grounded answers with API-key rotation and missing-information routing
+- Optional scheduled website synchronization
+- Offline model caching and pre-built knowledge indexes
+
+## Technologies
+
+- Python 3.10
+- FastAPI and Uvicorn
+- ChromaDB
+- BGE-M3 embeddings
+- BM25 and Reciprocal Rank Fusion
+- Groq API with `openai/gpt-oss-120b`
+- SymSpell and RapidFuzz
+- python-docx, Playwright, and Chromium
+- Beautiful Soup, Pandas, and LXML
+- Nuitka `.pyd` compiled modules
+- HTML, CSS, and JavaScript
 
 ## System Requirements
 
 | Requirement | Minimum |
 |---|---|
-| Operating system | Windows 10 / 11 / Windows Server |
-| Python | Version 3.10 (exact) |
+| Operating System | Windows 10, Windows 11, or Windows Server |
+| Python | 3.10 (exact) |
 | RAM | 8 GB |
-| Free disk space | 15 GB |
-| Internet | Needed for setup only |
+| Free Disk Space | 15 GB |
+| Internet | Required during setup and for Groq API access |
 
----
+## Deployment
 
-## Deployment Steps
+### 1. Download the Package
 
-### 1. Download the repository
-Download (or clone) this repository to the server and extract it into a folder.
+Download or clone the repository and extract it to the target server.
 
-### 2. Run `setup.bat` — one time only
-Double-click `setup.bat`.
+### 2. Run Initial Setup
 
-This installs everything automatically: Python libraries, the Chromium browser, and the AI models (~4 GB download). It takes 10–30 minutes. **Do not close the window until it says it is finished.**
+Run `setup.bat` once.
 
-### 3. Add the API keys (`.env`)
-1. Make a copy of `.env.example`
-2. Rename the copy to `.env`
-3. Open `.env` and fill in the API keys
-4. Save the file
+The setup script:
 
-Keep this file secret — never share it or upload it anywhere.
+- Creates a Python virtual environment
+- Installs the required dependencies
+- Installs Chromium for automated website synchronization
+- Downloads the required AI model weights
 
-### 4. Start the chat — `run.bat`
-Double-click `run.bat`. The server needs 1–2 minutes to start.
+The initial setup may take 10-30 minutes depending on network speed.
 
-The chat is then available at: **http://localhost:8000**
+### 3. Configure API Keys
 
-Keep the window open while the chat is in use.
+Create the environment file:
 
-### 5. (Optional) Automatic data updates — `sync.bat`
-Double-click `sync.bat` if you want the data to update automatically on a schedule. It runs in its own window next to `run.bat`.
+```bat
+copy .env.example .env
+```
 
-This step is optional — the chat works without it.
+Open `.env` and configure the Groq keys:
 
----
+```text
+GROQ_API_KEY=your-primary-key
+GROQ_API_KEYS=your-primary-key,your-secondary-key
+```
 
-## Daily Use
+Do not share `.env` or commit it to a repository.
 
-| File | When to run |
+### 4. Start the Application
+
+Run:
+
+```bat
+run.bat
+```
+
+Open:
+
+```text
+http://localhost:8000
+```
+
+Keep the terminal window open while the chatbot is in use. The first startup
+may take 1-2 minutes while the compiled modules and AI models load.
+
+## Repository Contents
+
+| Path | Purpose |
 |---|---|
-| `run.bat` | Every time you want the chat to run |
-| `sync.bat` | Optional — keeps data updated automatically |
-| `setup.bat` | Only once (or once per new computer) |
+| `app.pyd` | Compiled FastAPI application package |
+| `build_index.pyd` | Compiled knowledge-index builder |
+| `sync.pyd` | Compiled website-sync package |
+| `website_sync.pyd` | Compiled synchronization module |
+| `start_sync.py` | Launcher for the compiled sync module |
+| `data/` | Official TF knowledge-base documents |
+| `artifacts/` | ChromaDB, BM25, SymSpell, and change-detection files |
+| `static/` | Web interface assets |
+| `setup.bat` | One-time server setup |
+| `run.bat` | Starts the chatbot server |
+| `.env.example` | API-key configuration template |
 
----
+## Optional Data Synchronization
+
+The package includes a compiled website synchronization pipeline that can
+refresh News, Opportunities, and other TF sections.
+
+The sync tier intervals are:
+
+| Tier | Default Interval |
+|---|---|
+| News and Opportunities | Every 2 weeks |
+| Other sections | Every month |
+
+Start the scheduler with:
+
+```bat
+venv\Scripts\python.exe start_sync.py --schedule
+```
+
+Close or stop the synchronization process only when updates are no longer
+needed. A failed website page preserves its previous stored content instead of
+corrupting the knowledge base.
 
 ## Troubleshooting
 
-- **Server does not start:** check that `.env` exists and the API keys are filled in.
-- **First start is slow (1–2 min):** this is normal — the AI models are loading.
-- **Moved to a new computer?** Run `setup.bat` there once, copy your `.env`, then use `run.bat`.
+- **Server does not start:** Verify that `.env` exists and contains valid Groq
+  API keys.
+- **First startup is slow:** Initial model loading and index preparation are
+  normal.
+- **Deployment moved to another computer:** Run `setup.bat` once on the new
+  computer, copy the `.env` file, and start with `run.bat`.
+- **Missing dependencies:** Re-run `setup.bat` and do not close the setup
+  window until it reports completion.
 
----
+## License
 
-Developed by **Anas Ahmad**
+Released under the MIT License. See [LICENSE](LICENSE).
